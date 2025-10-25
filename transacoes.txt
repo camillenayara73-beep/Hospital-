@@ -1,0 +1,3 @@
+# Modelo das transações:  1 - ID, 2 - Produto, 3 - Quantidade, 4 - Data
+1, Camisa, 2, 2025-10-22
+2, Calça, 1, 2025-10-21
